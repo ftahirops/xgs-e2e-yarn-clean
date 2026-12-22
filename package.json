@@ -1,0 +1,1 @@
+{"name":"xgs-e2e-yarn-clean","version":"1.0.0","private":true,"main":"index.js","scripts":{"start":"node index.js"},"engines":{"node":"22.x"},"dependencies":{"express":"^4.21.2"}}
